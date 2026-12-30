@@ -1,3 +1,4 @@
+import { Footer } from "@ics4u-assignment-04/components/site/Footer";
 import { Box, Container, Flex } from "@radix-ui/themes";
 import { Outlet } from "react-router-dom";
 
@@ -10,6 +11,7 @@ export const MainLayout = () => {
             <Outlet />
           </main>
         </Box>
+        <Footer/>
       </Flex>
     </Container>
   );
